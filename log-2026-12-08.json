@@ -1,0 +1,127 @@
+[
+    {
+        "id": "203154",
+        "time": "1796728153776",
+        "appid": "616bedbc86c6db87c13bc0012b541b93",
+        "session": "t2UgP",
+        "bereich": "reader_geschichtedesagathon",
+        "item": "",
+        "action": "enter",
+        "value": "geschichtedesagathon",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203155",
+        "time": "1796728153766",
+        "appid": "616bedbc86c6db87c13bc0012b541b93",
+        "session": "t2UgP",
+        "bereich": "start",
+        "item": "",
+        "action": "enter",
+        "value": "",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203156",
+        "time": "1796728155954",
+        "appid": "616bedbc86c6db87c13bc0012b541b93",
+        "session": "t2UgP",
+        "bereich": "reader_geschichtedesagathon",
+        "item": "page34",
+        "action": "enter",
+        "value": "0.022",
+        "words": "86",
+        "elementids": [
+            "geschichtedesagathon-8359c",
+            "geschichtedesagathon-84bdd",
+            "geschichtedesagathon-96e4a",
+            "geschichtedesagathon-dbdf4"
+        ]
+    },
+    {
+        "id": "203157",
+        "time": "1796728162872",
+        "appid": "616bedbc86c6db87c13bc0012b541b93",
+        "session": "t2UgP",
+        "bereich": "reader_geschichtedesagathon",
+        "item": "page35",
+        "action": "enter",
+        "value": "0.0226",
+        "words": "99",
+        "elementids": [
+            "geschichtedesagathon-96e4a",
+            "geschichtedesagathon-ed937"
+        ]
+    },
+    {
+        "id": "203158",
+        "time": "1796728165336",
+        "appid": "616bedbc86c6db87c13bc0012b541b93",
+        "session": "t2UgP",
+        "bereich": "reader_geschichtedesagathon",
+        "item": "page36",
+        "action": "leave",
+        "value": "0.022",
+        "words": "99",
+        "elementids": [
+            "geschichtedesagathon-96e4a",
+            "geschichtedesagathon-ed937"
+        ]
+    },
+    {
+        "id": "203159",
+        "time": "1796740272051",
+        "appid": "9190943746113f9500cd8b9c2f4230bc",
+        "session": "f3cKe",
+        "bereich": "reader_kinderundhausmrchen",
+        "item": "page12",
+        "action": "enter",
+        "value": "0.0141",
+        "words": "318",
+        "elementids": [
+            "kinderundhausmrchen-0ffa1",
+            "kinderundhausmrchen-1d5de",
+            "kinderundhausmrchen-2ae11",
+            "kinderundhausmrchen-3d8ba",
+            "kinderundhausmrchen-5092f",
+            "kinderundhausmrchen-53572",
+            "kinderundhausmrchen-58296",
+            "kinderundhausmrchen-5b4a6",
+            "kinderundhausmrchen-6b7ec",
+            "kinderundhausmrchen-82af9",
+            "kinderundhausmrchen-9918d",
+            "kinderundhausmrchen-a8a0f",
+            "kinderundhausmrchen-d5cfc",
+            "kinderundhausmrchen-f1b11"
+        ]
+    },
+    {
+        "id": "203160",
+        "time": "1796740271998",
+        "appid": "9190943746113f9500cd8b9c2f4230bc",
+        "session": "f3cKe",
+        "bereich": "reader_kinderundhausmrchen",
+        "item": "page13",
+        "action": "reenter",
+        "value": "0.013",
+        "words": "318",
+        "elementids": [
+            "kinderundhausmrchen-0ffa1",
+            "kinderundhausmrchen-1d5de",
+            "kinderundhausmrchen-2ae11",
+            "kinderundhausmrchen-3d8ba",
+            "kinderundhausmrchen-5092f",
+            "kinderundhausmrchen-53572",
+            "kinderundhausmrchen-58296",
+            "kinderundhausmrchen-5b4a6",
+            "kinderundhausmrchen-6b7ec",
+            "kinderundhausmrchen-82af9",
+            "kinderundhausmrchen-9918d",
+            "kinderundhausmrchen-a8a0f",
+            "kinderundhausmrchen-d5cfc",
+            "kinderundhausmrchen-f1b11"
+        ]
+    }
+]
