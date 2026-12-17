@@ -1,0 +1,86 @@
+[
+    {
+        "id": "203360",
+        "time": "1797479078742",
+        "appid": "45e153fdb2360ee3bc4a80c5ae2fba88",
+        "session": "mSG5A",
+        "bereich": "start",
+        "item": "",
+        "action": "enter",
+        "value": "",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203361",
+        "time": "1797479084324",
+        "appid": "45e153fdb2360ee3bc4a80c5ae2fba88",
+        "session": "mSG5A",
+        "bereich": "datenschutz-bestaetigen",
+        "item": "",
+        "action": "enter",
+        "value": "",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203362",
+        "time": "1797523922309",
+        "appid": "ea5d98035eb66272c01794c07c99e1f7",
+        "session": "X1Mz6",
+        "bereich": "start",
+        "item": "",
+        "action": "enter",
+        "value": "",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203363",
+        "time": "1797523922315",
+        "appid": "ea5d98035eb66272c01794c07c99e1f7",
+        "session": "X1Mz6",
+        "bereich": "reader_briefandenvater",
+        "item": "",
+        "action": "enter",
+        "value": "briefandenvater",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203364",
+        "time": "1797523922967",
+        "appid": "ea5d98035eb66272c01794c07c99e1f7",
+        "session": "X1Mz6",
+        "bereich": "reader_briefandenvater",
+        "item": "page38",
+        "action": "enter",
+        "value": "0.2216",
+        "words": "91",
+        "elementids": [
+            "briefandenvater-18cd5",
+            "briefandenvater-b876e",
+            "briefandenvater-e2d7a",
+            "briefandenvater-f7dec",
+            "briefandenvater-f8aca"
+        ]
+    },
+    {
+        "id": "203365",
+        "time": "1797523923144",
+        "appid": "ea5d98035eb66272c01794c07c99e1f7",
+        "session": "X1Mz6",
+        "bereich": "reader_briefandenvater",
+        "item": "page39",
+        "action": "leave",
+        "value": "0.2159",
+        "words": "91",
+        "elementids": [
+            "briefandenvater-18cd5",
+            "briefandenvater-b876e",
+            "briefandenvater-e2d7a",
+            "briefandenvater-f7dec",
+            "briefandenvater-f8aca"
+        ]
+    }
+]
