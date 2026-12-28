@@ -1,0 +1,88 @@
+[
+    {
+        "id": "203463",
+        "time": "1798463783575",
+        "appid": "bee0db935d444755f2a970cda2b6b5ca",
+        "session": "qDZjA",
+        "bereich": "reader_buntesteine",
+        "item": "",
+        "action": "enter",
+        "value": "buntesteine",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203464",
+        "time": "1798463783560",
+        "appid": "bee0db935d444755f2a970cda2b6b5ca",
+        "session": "qDZjA",
+        "bereich": "start",
+        "item": "",
+        "action": "enter",
+        "value": "",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203465",
+        "time": "1798463785474",
+        "appid": "bee0db935d444755f2a970cda2b6b5ca",
+        "session": "qDZjA",
+        "bereich": "reader_buntesteine",
+        "item": "page172",
+        "action": "enter",
+        "value": "0.1638",
+        "words": "96",
+        "elementids": [
+            "buntesteine-265e5",
+            "buntesteine-42cc9",
+            "buntesteine-b47b2",
+            "buntesteine-bc707",
+            "buntesteine-bd545",
+            "buntesteine-cff87"
+        ]
+    },
+    {
+        "id": "203466",
+        "time": "1798463788677",
+        "appid": "bee0db935d444755f2a970cda2b6b5ca",
+        "session": "qDZjA",
+        "bereich": "reader_buntesteine",
+        "item": "location",
+        "action": "close",
+        "value": "reject",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203467",
+        "time": "1798463790486",
+        "appid": "bee0db935d444755f2a970cda2b6b5ca",
+        "session": "qDZjA",
+        "bereich": "reader_buntesteine",
+        "item": "page173",
+        "action": "leave",
+        "value": "0.1629",
+        "words": "96",
+        "elementids": [
+            "buntesteine-265e5",
+            "buntesteine-42cc9",
+            "buntesteine-b47b2",
+            "buntesteine-bc707",
+            "buntesteine-bd545",
+            "buntesteine-cff87"
+        ]
+    },
+    {
+        "id": "203468",
+        "time": "1798486565992",
+        "appid": "8539d05f64560fefad3b22782acd1544",
+        "session": "vfrUT",
+        "bereich": "start",
+        "item": "",
+        "action": "enter",
+        "value": "",
+        "words": "0",
+        "elementids": []
+    }
+]
