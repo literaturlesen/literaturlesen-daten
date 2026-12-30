@@ -1,0 +1,60 @@
+[
+    {
+        "id": "203470",
+        "time": "1798651330886",
+        "appid": "8ac55275d2fbfa7b7ad82927fe6f00da",
+        "session": "OwflT",
+        "bereich": "start",
+        "item": "",
+        "action": "enter",
+        "value": "",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203471",
+        "time": "1798651330894",
+        "appid": "8ac55275d2fbfa7b7ad82927fe6f00da",
+        "session": "OwflT",
+        "bereich": "reader_briefandenvater",
+        "item": "",
+        "action": "enter",
+        "value": "briefandenvater",
+        "words": "0",
+        "elementids": []
+    },
+    {
+        "id": "203472",
+        "time": "1798651331662",
+        "appid": "8ac55275d2fbfa7b7ad82927fe6f00da",
+        "session": "OwflT",
+        "bereich": "reader_briefandenvater",
+        "item": "page8",
+        "action": "enter",
+        "value": "0.0573",
+        "words": "82",
+        "elementids": [
+            "briefandenvater-0e157",
+            "briefandenvater-10306",
+            "briefandenvater-4d1d4",
+            "briefandenvater-53898"
+        ]
+    },
+    {
+        "id": "203473",
+        "time": "1798651368575",
+        "appid": "8ac55275d2fbfa7b7ad82927fe6f00da",
+        "session": "OwflT",
+        "bereich": "reader_briefandenvater",
+        "item": "page9",
+        "action": "leave",
+        "value": "0.051",
+        "words": "82",
+        "elementids": [
+            "briefandenvater-0e157",
+            "briefandenvater-10306",
+            "briefandenvater-4d1d4",
+            "briefandenvater-53898"
+        ]
+    }
+]
